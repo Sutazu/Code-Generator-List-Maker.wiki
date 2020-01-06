@@ -10,9 +10,9 @@ Program needs JDK to run.
 
 Any and every feedback is welcomed. If you have any suggestions I'd love to hear them.
 
+***
 
 **Update January 4th 2020:**
-***
 
 
 - Implemented checkbox for not allowing users to re-enter the list. When checked, will give a message if one tries to enter a username that is on the save file.
@@ -26,3 +26,5 @@ Any and every feedback is welcomed. If you have any suggestions I'd love to hear
 - Entering the username and pressing the Enter-key will now be as if you've pressed the "Add" button.
 
 - Names disappear from the username text field after being added to the list.
+
+***
