@@ -12,6 +12,12 @@ Any and every feedback is welcomed. If you have any suggestions I'd love to hear
 
 ***
 
+**Update January 5th 2020:**
+
+- You will now be able to enter your switch friend code and save it onto a file or copy it to your clipboard. By saving your friend code, it will remain there even after closing the application. 
+
+***
+
 **Update January 4th 2020:**
 
 
